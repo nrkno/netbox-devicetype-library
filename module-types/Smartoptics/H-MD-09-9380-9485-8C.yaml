@@ -16,7 +16,7 @@ front-ports:
     type: lc-upc
     rear_port: Filter/{module}/Line
     rear_port_position: 1
-    description: Extension port (1520–1620 nm excl. ch passband)
+    description: Extension port (1520-1620 nm excl. ch passband)
   - name: Filter/{module}/Mon
     type: lc-upc
     rear_port: Filter/{module}/Line

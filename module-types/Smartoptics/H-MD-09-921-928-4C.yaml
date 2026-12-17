@@ -4,7 +4,8 @@ model: H-MD-09-921-928-4C
 part_number: H-MD-09-921-928-4C
 weight: 0.2
 weight_unit: kg
-comments: '[Smartoptics Datasheet](https://smartoptics.com/wp-content/uploads/2023/01/so-ds-h-md-09-xxx-yyy-4c-r5.6.pdf) 8-channel 16QAM supporting DWDM Mux/Demux with Extension and Monitor ports'
+comments: '[Smartoptics Datasheet](https://smartoptics.com/wp-content/uploads/2023/01/so-ds-h-md-09-xxx-yyy-4c-r5.6.pdf) 8-channel 16QAM supporting DWDM
+  Mux/Demux with Extension and Monitor ports'
 rear-ports:
   - name: Filter/{module}/Line
     type: lc-upc

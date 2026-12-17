@@ -4,7 +4,8 @@ model: H-MD-09-937-944
 part_number: H-MD-09-937-944
 weight: 0.2
 weight_unit: kg
-comments: '[Smartoptics Datasheet](https://smartoptics.com/wp-content/uploads/2023/01/so-ds-h-md-09-xxx-yyy-r5.5.pdf) 8-channel DWDM Mux/Demux with Extension and Monitor ports'
+comments: '[Smartoptics Datasheet](https://smartoptics.com/wp-content/uploads/2023/01/so-ds-h-md-09-xxx-yyy-r5.5.pdf) 8-channel DWDM Mux/Demux with Extension
+  and Monitor ports'
 rear-ports:
   - name: Filter/{module}/Line
     type: lc-upc
